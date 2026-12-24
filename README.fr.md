@@ -1,30 +1,32 @@
 <p align="center"><a href="README.md">English</a> | <a href="README.es.md">Español</a> | <a href="README.fr.md">Français</a> | <a href="README.de.md">Deutsch</a> | <a href="README.it.md">Italiano</a> | <a href="README.pt.md">Português</a> | <a href="README.zh.md">简体中文</a> | <a href="README.ja.md">日本語</a> | <a href="README.ru.md">Русский</a></p>
 
 <p align="center">
-  <img src="assets/icon.png" width="96" height="96" style="border-radius: 22px; box-shadow: 0 4px 14px rgba(0,0,0,0.18);" alt="Arcade Matrix 78 app icon" />
+  <img src="assets/icon.webp" width="96" height="96" style="border-radius: 22px; box-shadow: 0 4px 14px rgba(0,0,0,0.18);" alt="Arcade Matrix 78 app icon" />
 </p>
 
 <h1 align="center">Arcade Matrix 78: Retro Games</h1>
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/Arcade-Matrix-78-Retro-Games?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/Arcade-Matrix-78-Retro-Games/total?style=flat-square" alt="Downloads" /></p>
 
-**Arcade Matrix 78** — Play classic 8-bit arcade favorites, action hits, and retro console games.
+**Arcade Matrix 78** — Jouez aux classiques d'arcade 8 bits, aux succès d'action et aux jeux de console rétro.
 
-[**⬇ Download Arcade Matrix 78 APK**](https://github.com/WireonwebLabs/Arcade-Matrix-78-Retro-Games/releases/download/v15/ArcadeMatrix78-v15.apk) · [Toutes les versions](https://github.com/WireonwebLabs/Arcade-Matrix-78-Retro-Games/releases) · [Site web](https://wireonweblabs.netlify.app/app/arcadematrix)
+[**⬇ Télécharger Arcade Matrix 78 APK**](https://github.com/WireonwebLabs/Arcade-Matrix-78-Retro-Games/releases/download/v15/ArcadeMatrix78-v15.apk) · [Toutes les versions](https://github.com/WireonwebLabs/Arcade-Matrix-78-Retro-Games/releases) · [Site web](https://wireonweblabs.netlify.app/app/arcadematrix)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="Arcade Matrix 78 banner" />
-  <img src="assets/screenshot-1.png" width="230" alt="Arcade Matrix 78 screenshot 1" />
-  <img src="assets/screenshot-2.png" width="230" alt="Arcade Matrix 78 screenshot 2" />
+  <img src="assets/screenshot-1.webp" width="230" alt="Arcade Matrix 78 screenshot 1" />
+  <img src="assets/screenshot-2.webp" width="230" alt="Arcade Matrix 78 screenshot 2" />
   <img src="assets/screenshot-3.png" width="230" alt="Arcade Matrix 78 screenshot 3" />
-  <img src="assets/screenshot-4.png" width="230" alt="Arcade Matrix 78 screenshot 4" />
+  <img src="assets/screenshot-4.webp" width="230" alt="Arcade Matrix 78 screenshot 4" />
 </p>
 
 ## Fonctionnalités
 
-- **Responsive Control Mapping:** Custom-built touch control layouts, complete with a classic virtual D-Pad and precision action buttons, provide direct input accuracy.
-- **Optimized Mobile Performance:** Enjoy smooth frame rates and fast launch times with minimal battery drain and storage impact.
-- **Retro Visual Aesthetics:** Clean, vibrant pixel-art presentation paired with nostalgic arcade sound design for an engaging retro session every time.
+- **Modes de jeu Collection d'arcade classique:** Accédez à une bibliothèque polyvalente d'action pixel de style vintage, de jeux de tir spatiaux et de défis de plateforme classiques dans un seul conteneur d'application léger.
+- **Cartographie de contrôle réactive:** Les dispositions de commandes tactiles personnalisées, complétées par un D-Pad virtuel classique et des boutons d'action de précision, offrent une précision de saisie directe.
+- **Performances mobiles optimisées:** Profitez de fréquences d'images fluides et de temps de lancement rapides avec une décharge de batterie et un impact sur le stockage minimes.
+- **Esthétique visuelle rétro:** Présentation pixel-art épurée et vibrante associée à une conception sonore d'arcade nostalgique pour une session rétro engageante à chaque fois.
+- Entrez dans le hub de l'arcade numérique avec Arcade Matrix 78, une collection complète de jeux d'arcade classiques conçus pour amener le jeu vintage rapide directement sur les écrans mobiles modernes.
 
 ## Comment installer
 
@@ -37,4 +39,4 @@
 
 Créé par [WireonwebLabs](https://wireonweblabs.netlify.app) · Assistance: wireonweblabs@gmail.com
 
-<sub>Mots-clés: arcade matrix 78, retro & arcade, android games, retro games, arcade, mobile gaming, apk download</sub>
+<sub>Mots-clés: matrice d'arcade 78, rétro et arcade, jeux Android, jeux rétro, arcade, jeux mobiles, télécharger l'apk</sub>
